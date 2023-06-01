@@ -1,3 +1,5 @@
-Stripe API for Payment 
+Stripe API for Payment
+
 Google Maps API
+
 Firebase for login/registration (Flutterfire)
